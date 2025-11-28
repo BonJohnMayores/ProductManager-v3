@@ -80,6 +80,7 @@ if (isset($_POST['insert'])) {
                                 required readonly>
                         </div>
 
+                        <a href="orders.php" class="btn btn-secondary">Cancel</a>
                         <button type="reset" class="btn btn-secondary">Reset</button>
                         <button type="submit" name="insert" class="btn btn-primary">Save</button>
 

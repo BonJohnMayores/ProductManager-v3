@@ -70,6 +70,7 @@ if(isset($_POST['insert'])){
                             </div>
                         </div>
 
+                        <a href="products.php" class="btn btn-secondary">Cancel</a>
                         <button type="button" class="btn btn-secondary" id="resetBtn">Reset</button>
                         <button type="submit" class="btn btn-primary" name="insert">Save</button>
                     </form>
